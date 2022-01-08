@@ -71,7 +71,7 @@ CHIP ALU {
 ***
 # ALU
 * [ALU.hdl](ALU.md)
-*[ALU.out](ALU.md)
+*[ALU.out](ALU.out.md)
 ```
 // This file is part of www.nand2tetris.org
 // and the book "The Elements of Computing Systems"
