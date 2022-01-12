@@ -21,9 +21,8 @@ CHIP Not {
     // Put your code here:
     Nand(a = in, b = in, out = out);
 }
-![](https://github.com/derek120432/co110a/blob/master/week1%E5%9C%96/not.png)
 ```
-
+![](https://github.com/derek120432/co110a/blob/master/week1%E5%9C%96/not.png)
 ***
 # 2.and
 
