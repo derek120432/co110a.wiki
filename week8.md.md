@@ -81,4 +81,4 @@ CHIP CPU {
     And(a=isC, b=d3, out=writeM);         // writeM = isC & d3
 }
 ```
-![](https://github.com/derek120432/co110a/blob/master/week1%E5%9C%96/CPU.jpg)
+![](https://github.com/derek120432/co110a/blob/master/week1%E5%9C%96/CPU_iOS.jpg)
