@@ -1,3 +1,4 @@
+# 複製魏仲彥
 # 1.Not16
 
 ***
@@ -323,3 +324,6 @@ CHIP DMux8Way{
 }
 ```
 ***
+![](https://github.com/derek120432/co110a/blob/master/week1%E5%9C%96/week2(1)_iOS.jpg)
+![](https://github.com/derek120432/co110a/blob/master/week1%E5%9C%96/week2(2)_iOS.jpg)
+![](https://github.com/derek120432/co110a/blob/master/week1%E5%9C%96/week2(3)_iOS.jpg)
