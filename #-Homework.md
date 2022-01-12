@@ -8,3 +8,4 @@
 * [week8](week8.md)
 * [week9](week9.md)
 * [平時小作業](week10.md)
+* [補充教材學習報告](final.md)
