@@ -1,4 +1,5 @@
-# C語言標準函式庫
+# C語言標準函式庫 不是原創
+## 複製來源
 * memcpy() 
 ```
 #include <stdio.h>
@@ -56,7 +57,7 @@ int main()
 ```
 
 ***
-# 資料來源:
-* (http://tw.gitbook.net/c_standard_library/c_function_sprintf.html)
-* 
-* 
+# 資料來源
+* memcpy():http://tw.gitbook.net/c_standard_library/c_function_memcpy.html
+* assert():http://tw.gitbook.net/c_standard_library/c_macro_assert.html
+* snprintf():http://tw.gitbook.net/c_standard_library/c_function_sprintf.html
