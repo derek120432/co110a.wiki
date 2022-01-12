@@ -63,5 +63,5 @@ int main()
 * snprintf():http://tw.gitbook.net/c_standard_library/c_function_sprintf.html
 
 ***
-# ALU
+# ALU 證明
 ![](https://github.com/derek120432/co110a/blob/master/week1%E5%9C%96/%E5%B0%8F%E4%BD%9C%E6%A5%ADALU_iOS.jpg)
