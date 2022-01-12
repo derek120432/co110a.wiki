@@ -102,3 +102,5 @@ Add16(a=in,b[0]=true,out=out);
 ```
 
 ***
+![](https://github.com/derek120432/co110a/blob/master/week1%E5%9C%96/week3(1)_iOS.jpg)
+![](https://github.com/derek120432/co110a/blob/master/week1%E5%9C%96/week3(2)_iOS.jpg)
