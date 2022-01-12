@@ -21,6 +21,7 @@ CHIP Not {
     // Put your code here:
     Nand(a = in, b = in, out = out);
 }
+![](https://github.com/derek120432/co110a/blob/master/week1%E5%9C%96/not.png)
 ```
 
 ***
@@ -49,6 +50,7 @@ CHIP And {
     Not(in = nab, out = out);
 }
 ```
+![](https://github.com/derek120432/co110a/blob/master/week1%E5%9C%96/and.png)
 ***
 # 3.or
 
@@ -76,6 +78,7 @@ CHIP Or {
     Nand(a = na, b = nb, out = out);
 }
 ```
+![](https://github.com/derek120432/co110a/blob/master/week1%E5%9C%96/or.png)
 ***
 # 4.Xor
 
@@ -104,6 +107,7 @@ CHIP Xor {
 	Or(a = nab, b = anb, out = out);
 }
 ```
+![](https://github.com/derek120432/co110a/blob/master/week1%E5%9C%96/Xor.png)
 ***
 # 5.Mux
 
@@ -132,6 +136,7 @@ CHIP Mux {
     Or(a = asel, b = bsel, out=out);
 }
 ```
+![](https://github.com/derek120432/co110a/blob/master/week1%E5%9C%96/Mux.png)
 ***
 # 6.DMux
 
@@ -159,4 +164,5 @@ CHIP DMux {
     And(a = in, b = sel, out = b);
 }
 ```
+![](https://github.com/derek120432/co110a/blob/master/week1%E5%9C%96/DMux.png)
 ***
