@@ -146,3 +146,4 @@ CHIP ALU {
 }
 ```
 ***
+![](https://github.com/derek120432/co110a/blob/master/week1%E5%9C%96/week4_iOS.jpg)
